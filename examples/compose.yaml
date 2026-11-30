@@ -1,6 +1,6 @@
 services:
   homeserver:
-    image: ghcr.io/matrix-construct/tuwunel@sha256:3dde1e9b3503c68218f95415ec3ebff522bd945065ba76019d408543540d1730
+    image: ghcr.io/matrix-construct/tuwunel@sha256:d63ce59869f341c09ee89e3a4e355147b18488f9293cc78bc9ab14ff2036f2b5
     environment:
       TUWUNEL_CONFIG: /etc/tuwunel/tuwunel.toml
       TUWUNEL_APPSERVICE__matrix-for-ai__AS_TOKEN: ${MATRIX_AS_TOKEN}
@@ -38,7 +38,7 @@ services:
         ipv4_address: 172.30.77.10
 
   element:
-    image: docker.io/vectorim/element-web@sha256:88258ceafe3223f5ace9abaf68d3e30361540c7799be81b497b0aa3229ef38bd
+    image: docker.io/vectorim/element-web@sha256:8812792403c7b9f94c0cd433bd2eb8dd9f1eb8a7908261aece71c1d5e2540561
     environment:
       ELEMENT_WEB_PORT: 8080
     volumes:

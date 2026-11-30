@@ -1,6 +1,6 @@
 services:
   certificates:
-    image: ghcr.io/element-hq/synapse@sha256:c6b5dba477c41b22167e771174456364b7c9c83a4cb2d5d7ee1e530334c5cd06
+    image: ghcr.io/element-hq/synapse@sha256:2cdc84f1de4687af89e4b7b1fe7b5f93e0ee7913243b63f79b05319cb6a8f525
     healthcheck:
       disable: true
     entrypoint: ["/certificates.sh"]
@@ -40,7 +40,7 @@ services:
       - homeserver
 
   remote-homeserver:
-    image: ghcr.io/element-hq/synapse@sha256:c6b5dba477c41b22167e771174456364b7c9c83a4cb2d5d7ee1e530334c5cd06
+    image: ghcr.io/element-hq/synapse@sha256:2cdc84f1de4687af89e4b7b1fe7b5f93e0ee7913243b63f79b05319cb6a8f525
     entrypoint: ["sh", "-c"]
     command:
       - python -m synapse.app.homeserver -c /config/homeserver.yaml --generate-keys
@@ -74,7 +74,7 @@ services:
       - remote-homeserver
 
   human:
-    image: ghcr.io/element-hq/synapse@sha256:c6b5dba477c41b22167e771174456364b7c9c83a4cb2d5d7ee1e530334c5cd06
+    image: ghcr.io/element-hq/synapse@sha256:2cdc84f1de4687af89e4b7b1fe7b5f93e0ee7913243b63f79b05319cb6a8f525
     healthcheck:
       disable: true
     entrypoint: ["sh", "-c"]
